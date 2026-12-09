@@ -13,4 +13,5 @@ Daily annoyances, other small problems
 11. Not working on my Luxury Ball living dex
 12. Not sleeping enough/properly
 13. Leaving projects unfinished
-14. 
+14. I don’t know any programming languages
+15. 
